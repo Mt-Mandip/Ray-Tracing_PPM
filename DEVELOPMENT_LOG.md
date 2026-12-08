@@ -4,3 +4,4 @@
 - [2026-12-04T18:12:45+05:45] created white circle in black screen
 - [2026-12-07T13:05:11+05:45] diffuse lighting done
 - [2026-12-08T14:22:30+05:45] ray sphere intersection logic correct
+- [2026-12-08T17:48:19+05:45] specular highlight added
