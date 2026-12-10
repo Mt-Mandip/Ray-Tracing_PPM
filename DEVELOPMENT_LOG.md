@@ -6,3 +6,4 @@
 - [2026-12-08T14:22:30+05:45] ray sphere intersection logic correct
 - [2026-12-08T17:48:19+05:45] specular highlight added
 - [2026-12-08T20:15:04+05:45] implemented shadow rays
+- [2026-12-10T19:33:51+05:45] fixed shadow rays bug
