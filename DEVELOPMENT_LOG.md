@@ -9,3 +9,4 @@
 - [2026-12-10T19:33:51+05:45] fixed shadow rays bug
 - [2026-12-11T13:18:40+05:45] added scene and hittable.h for multi spheres
 - [2026-12-13T16:10:12+05:45] error fix after hit record was aded
+- [2026-12-15T19:02:33+05:45] fixed incorrect image
