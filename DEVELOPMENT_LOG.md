@@ -13,3 +13,4 @@
 - [2026-12-16T15:11:08+05:45] Create material class
 - [2026-12-16T17:04:41+05:45] readjusted lightpos and spheres
 - [2026-12-16T18:34:55+05:45] make and test diff. materials
+- [2026-12-16T20:20:19+05:45] made a scene with many diff. spheres
