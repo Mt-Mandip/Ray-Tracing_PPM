@@ -20,3 +20,4 @@
 - [2026-12-22T19:50:18+05:45] black dots on glass bug fixed
 - [2026-12-22T20:30:49+05:45] fixed error after added refraction
 - [2026-12-27T17:22:10+05:45] change to p6 ppm image and direct row write
+- [2026-12-29T15:45:33+05:45] added light.h ans multiple point light test
